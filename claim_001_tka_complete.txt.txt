@@ -1,0 +1,122 @@
+================================================================================
+                        PRIOR AUTHORIZATION REQUEST
+                 Orthopedic Surgery - Total Knee Arthroplasty
+================================================================================
+
+REQUEST INFORMATION
+--------------------------------------------------------------------------------
+Request Date: 12/19/2024
+Service Date: 01/20/2025
+Urgency Level: Routine
+Facility: Memorial General Hospital
+
+PATIENT INFORMATION
+--------------------------------------------------------------------------------
+Patient Name: Robert James Anderson
+Date of Birth: 05/21/1975
+Age: 49 years
+Gender: Male
+Member ID: MEM789456123
+Group Number: GRP-44521
+Insurance Provider: HealthWell Insurance
+Policy ID: POLICY-001
+
+REQUESTING PROVIDER
+--------------------------------------------------------------------------------
+Physician Name: Dr. Michael Chen, MD, FAAOS
+Specialty: Orthopedic Surgery
+NPI: 1234567890
+Phone: (555) 234-5678
+Fax: (555) 234-5679
+Address: 456 Medical Center Drive, Suite 200, Healthcare City, ST 12345
+
+DIAGNOSIS INFORMATION
+--------------------------------------------------------------------------------
+Primary ICD-10 Code: M17.11 - Primary osteoarthritis, right knee
+Secondary ICD-10 Code: E11.65 - Type 2 diabetes mellitus with hyperglycemia
+Additional ICD-10 Code: I10 - Essential (primary) hypertension
+
+PROCEDURE INFORMATION
+--------------------------------------------------------------------------------
+Procedure Name: Total Knee Arthroplasty (TKA) - Right Knee
+CPT Code: 27447
+CPT Description: Arthroplasty, knee, condyle and plateau; medial AND lateral compartments
+Place of Service: Inpatient Hospital
+Expected Length of Stay: 2-3 days
+
+================================================================================
+                      CLINICAL NOTES / JUSTIFICATION
+================================================================================
+
+HISTORY OF PRESENT ILLNESS:
+Mr. Anderson is a 49-year-old male with a 5-year history of progressive right 
+knee pain. The pain has significantly worsened over the past 12 months, now 
+rated 8/10 with weight-bearing activities. He reports difficulty walking more 
+than one block, climbing stairs, and getting up from a seated position. Night 
+pain frequently disrupts his sleep.
+
+CONSERVATIVE TREATMENT HISTORY:
+The patient has undergone extensive conservative management over the past 18 
+months:
+
+1. Physical Therapy: Completed 12 weeks of supervised physical therapy 
+   (March-June 2024) focusing on quadriceps strengthening, range of motion 
+   exercises, and gait training. Minimal improvement noted.
+
+2. Medications:
+   - Ibuprofen 800mg TID x 6 months - discontinued due to GI symptoms
+   - Meloxicam 15mg daily x 4 months - partial relief only
+   - Acetaminophen 1000mg QID - currently using, inadequate pain control
+
+3. Injections:
+   - Corticosteroid injection (Kenalog 40mg) on 01/15/2024 - relief lasted 3 weeks
+   - Corticosteroid injection (Kenalog 40mg) on 04/20/2024 - relief lasted 2 weeks
+   - Hyaluronic acid injection series (3 injections) completed 07/2024 - no 
+     significant benefit
+
+4. Assistive Devices: Currently uses a cane for ambulation
+
+PHYSICAL EXAMINATION:
+- Moderate varus deformity of right knee
+- Palpable crepitus with range of motion
+- Range of motion: Flexion 95 degrees (limited), Extension -10 degrees 
+  (lacks full extension)
+- Joint line tenderness medially
+- Stable to varus/valgus stress
+- Neurovascular status intact
+
+IMAGING RESULTS:
+Weight-bearing AP and lateral X-rays of right knee dated 09/15/2024:
+- Kellgren-Lawrence Grade 4 osteoarthritis
+- Complete loss of medial joint space with bone-on-bone contact
+- Subchondral sclerosis and osteophyte formation
+- No evidence of avascular necrosis
+
+LABORATORY VALUES:
+- HbA1c: 6.8% (controlled diabetes)
+- BMI: 31.2 kg/m2
+- CBC, BMP, PT/INR: Within normal limits
+- Urinalysis: Negative for infection
+
+MEDICAL CLEARANCE:
+Patient has been cleared for surgery by his primary care physician and 
+cardiologist. Cardiac stress test completed 08/2024 was negative for ischemia.
+
+CLINICAL SUMMARY:
+Mr. Anderson meets all criteria for total knee arthroplasty. He has failed 
+comprehensive conservative management over 18 months, has severe radiographic 
+disease (K-L Grade 4), and experiences significant functional limitation 
+affecting his quality of life. His diabetes is well-controlled and he has 
+received appropriate preoperative clearances. Total knee arthroplasty is 
+medically necessary to restore function and reduce pain.
+
+================================================================================
+ATTESTATION
+================================================================================
+I certify that the information provided is accurate and complete. The requested
+procedure is medically necessary for this patient.
+
+Electronically Signed: Michael Chen, MD, FAAOS
+Date: 12/19/2024
+NPI: 1234567890
+================================================================================

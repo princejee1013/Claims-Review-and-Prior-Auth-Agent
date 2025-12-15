@@ -1,0 +1,197 @@
+# =============================================================================
+# Claims Review Agent - Git Ignore Configuration
+# =============================================================================
+
+# =============================================================================
+# CRITICAL: Secrets and Credentials - NEVER COMMIT
+# =============================================================================
+.env
+.env.local
+.env.*.local
+.env.prod
+.env.production
+.env.staging
+.env.test
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+secrets/
+**/.secrets/
+credentials.json
+**/credentials.json
+*.credentials
+.credentials
+.ssh/
+.gnupg/
+.apikey
+.token
+.secret
+
+# =============================================================================
+# Python - Generated Files
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =============================================================================
+# Virtual Environments
+# =============================================================================
+venv/
+ENV/
+env/
+.venv/
+venv3/
+
+# =============================================================================
+# IDE and Editor
+# =============================================================================
+.idea/
+.vscode/
+.vscode/settings.json
+.vscode/launch.json
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+*.kate-swp
+.vim/
+
+# =============================================================================
+# Testing and Coverage
+# =============================================================================
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# =============================================================================
+# Logs and Runtime Output
+# =============================================================================
+output/logs/*.log
+output/logs/*.json
+*.log
+logs/
+*.out
+*.err
+
+# =============================================================================
+# Database Files
+# =============================================================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# =============================================================================
+# Temporary and Backup Files
+# =============================================================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.swp~
+*.~
+
+# =============================================================================
+# OS Generated Files
+# =============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.lnk
+.AppleDouble
+.LSOverride
+
+# =============================================================================
+# Jupyter Notebooks
+# =============================================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# =============================================================================
+# Static Analysis and Type Checking
+# =============================================================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pylint.d/
+
+# =============================================================================
+# Cache Directories
+# =============================================================================
+.cache/
+cache/
+*cache*
+.pytest_cache/
+__pycache__/
+
+# =============================================================================
+# LLM and API Response Caches (may contain sensitive data)
+# =============================================================================
+.langchain_cache/
+langchain_cache/
+*.pickle
+*.pkl
+.cache
+
+# =============================================================================
+# Configuration with Secrets
+# =============================================================================
+config.prod.py
+config.production.py
+settings.prod.json
+local_settings.py
+
+# =============================================================================
+# System and Build Files
+# =============================================================================
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.a
+Makefile.local
+*.class

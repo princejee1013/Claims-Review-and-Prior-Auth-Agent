@@ -1,0 +1,96 @@
+{
+  "policies": [
+    {
+      "policy_id": "IMAGING-001",
+      "policy_name": "MRI Brain",
+      "policy_version": "2024.01",
+      "service_category": "diagnostic_imaging",
+      "cpt_codes": ["70551", "70552", "70553"],
+      "icd_codes": ["R51", "G89.29", "G91.9", "R25.8", "F48.9"],
+      "is_covered": true,
+      "requires_prior_auth": true,
+      "coverage_percentage": 80,
+      "requires_auth_reason": "Ensure medical necessity before high-cost imaging",
+      "medical_necessity_criteria": [
+        {
+          "criteria_id": "IMAGING-001-C001",
+          "description": "Neurological symptoms warranting imaging",
+          "is_required": true,
+          "evidence_types": ["physician notes", "chief complaint"],
+          "keywords": ["headache", "migraine", "dizziness", "vertigo", "neurological", "seizure", "tremor", "weakness"]
+        },
+        {
+          "criteria_id": "IMAGING-001-C002",
+          "description": "Neuroimaging not performed in past 12 months",
+          "is_required": true,
+          "evidence_types": ["medical history"],
+          "keywords": ["previous imaging", "prior mri", "prior ct"]
+        },
+        {
+          "criteria_id": "IMAGING-001-C003",
+          "description": "MRI is clinically appropriate modality for indication",
+          "is_required": true,
+          "evidence_types": ["clinical judgment"],
+          "keywords": ["soft tissue", "brain", "cord", "whitespace"]
+        }
+      ],
+      "exclusions": [
+        "Routine screening MRI without symptoms",
+        "Follow-up imaging within 3 months without new symptoms"
+      ],
+      "limitations": [
+        "One MRI brain per 12 months unless clinically justified",
+        "Contrast studies require separate justification"
+      ],
+      "pre_auth_approval_timeline_days": 3,
+      "appeal_mechanism": "Radiology peer review",
+      "clinical_guideline_reference": "ACR MRI Appropriateness Criteria"
+    },
+    {
+      "policy_id": "IMAGING-002",
+      "policy_name": "MRI Spine",
+      "policy_version": "2024.01",
+      "service_category": "diagnostic_imaging",
+      "cpt_codes": ["72141", "72142", "72148", "72149", "72156", "72157"],
+      "icd_codes": ["M47.9", "M50.9", "M54.5", "M54.6", "M51.9"],
+      "is_covered": true,
+      "requires_prior_auth": true,
+      "coverage_percentage": 80,
+      "requires_auth_reason": "High-cost imaging requires clinical justification",
+      "medical_necessity_criteria": [
+        {
+          "criteria_id": "IMAGING-002-C001",
+          "description": "Clinical evidence of radiculopathy or myelopathy",
+          "is_required": true,
+          "evidence_types": ["physical exam", "clinical notes"],
+          "keywords": ["radiculopathy", "myelopathy", "nerve root", "cord compression", "positive straight leg", "positive kernig"]
+        },
+        {
+          "criteria_id": "IMAGING-002-C002",
+          "description": "Symptoms duration of at least 4-6 weeks before MRI",
+          "is_required": true,
+          "evidence_types": ["clinical timeline"],
+          "keywords": ["4 weeks", "6 weeks", "month", "months", "chronic"]
+        },
+        {
+          "criteria_id": "IMAGING-002-C003",
+          "description": "Consideration for surgery or advanced intervention planned",
+          "is_required": false,
+          "evidence_types": ["treatment plan"],
+          "keywords": ["surgery", "fusion", "discectomy", "intervention", "epidural"]
+        }
+      ],
+      "exclusions": [
+        "MRI for chronic low back pain without radiculopathy",
+        "Screening MRI without clinical symptoms"
+      ],
+      "limitations": [
+        "One MRI spine per region per 12 months",
+        "Imaging within 6 weeks of normal X-rays requires special justification"
+      ],
+      "pre_auth_approval_timeline_days": 3,
+      "appeal_mechanism": "Radiology physician review",
+      "clinical_guideline_reference": "ACR Appropriateness Criteria for Spine Imaging"
+    }
+  ]
+}

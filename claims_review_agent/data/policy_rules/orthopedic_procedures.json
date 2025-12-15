@@ -1,0 +1,175 @@
+{
+  "policies": [
+    {
+      "policy_id": "ORTHO-001",
+      "policy_name": "Total Knee Arthroplasty",
+      "policy_version": "2024.01",
+      "service_category": "surgical_procedure",
+      "cpt_codes": ["27447", "27448", "27449"],
+      "icd_codes": ["M17.11", "M17.12", "M17.0", "M19.01", "M19.02"],
+      "is_covered": true,
+      "requires_prior_auth": true,
+      "coverage_percentage": 80,
+      "requires_auth_reason": "High-cost procedure requiring medical necessity validation",
+      "medical_necessity_criteria": [
+        {
+          "criteria_id": "ORTHO-001-C001",
+          "description": "Failed conservative treatment for at least 3 months",
+          "is_required": true,
+          "evidence_types": ["documentation of physical therapy", "prescription records"],
+          "keywords": ["conservative treatment", "physical therapy", "failed", "weeks", "months"]
+        },
+        {
+          "criteria_id": "ORTHO-001-C002",
+          "description": "Evidence of significant degenerative joint disease or osteoarthritis",
+          "is_required": true,
+          "evidence_types": ["imaging results", "x-ray", "MRI"],
+          "keywords": ["bone-on-bone", "osteoarthritis", "degenerative", "cartilage loss", "imaging", "x-ray", "mri"]
+        },
+        {
+          "criteria_id": "ORTHO-001-C003",
+          "description": "Documented functional impairment affecting activities of daily living",
+          "is_required": true,
+          "evidence_types": ["clinical notes", "patient history"],
+          "keywords": ["functional impairment", "cannot walk", "severe pain", "mobility limited", "activities"]
+        },
+        {
+          "criteria_id": "ORTHO-001-C004",
+          "description": "Age consideration - typically performed in patients aged 50 or older",
+          "is_required": false,
+          "evidence_types": ["date of birth"],
+          "keywords": []
+        },
+        {
+          "criteria_id": "ORTHO-001-C005",
+          "description": "No absolute contraindications for surgery",
+          "is_required": true,
+          "evidence_types": ["medical history", "comorbidities"],
+          "keywords": ["contraindication", "uncontrolled diabetes", "severe heart disease", "coagulopathy"]
+        }
+      ],
+      "exclusions": [
+        "Post-operative rehabilitation (covered under different benefit)",
+        "Bilateral procedures performed at same time (require separate authorization)",
+        "Revision procedures within 10 years (pre-approval required)"
+      ],
+      "limitations": [
+        "One arthroplasty per knee per lifetime",
+        "Revision may be covered after 10+ years",
+        "Required to use in-network surgical facility",
+        "Home health post-op covered up to 30 visits"
+      ],
+      "pre_auth_approval_timeline_days": 5,
+      "appeal_mechanism": "Request peer-to-peer review with orthopedic surgeon",
+      "clinical_guideline_reference": "AAOS Guidelines for Total Knee Arthroplasty"
+    },
+    {
+      "policy_id": "ORTHO-002",
+      "policy_name": "Anterior Cervical Discectomy and Fusion (ACDF)",
+      "policy_version": "2024.01",
+      "service_category": "surgical_procedure",
+      "cpt_codes": ["22554", "22556", "22558", "22585", "22586"],
+      "icd_codes": ["M47.12", "M47.13", "M50.12", "M50.13", "M50.22", "M50.23", "M50.32", "M50.33"],
+      "is_covered": true,
+      "requires_prior_auth": true,
+      "coverage_percentage": 80,
+      "requires_auth_reason": "Complex spinal procedure with risk of complications",
+      "medical_necessity_criteria": [
+        {
+          "criteria_id": "ORTHO-002-C001",
+          "description": "Imaging evidence of cervical disc herniation or myelopathy",
+          "is_required": true,
+          "evidence_types": ["MRI cervical spine", "CT scan"],
+          "keywords": ["mri", "ct scan", "disc herniation", "myelopathy", "cord compression", "stenosis"]
+        },
+        {
+          "criteria_id": "ORTHO-002-C002",
+          "description": "Neurological symptoms (radiculopathy or myelopathy) for at least 6 weeks",
+          "is_required": true,
+          "evidence_types": ["physical exam findings", "clinical notes"],
+          "keywords": ["radiculopathy", "myelopathy", "numbness", "weakness", "tingling", "6 weeks", "months"]
+        },
+        {
+          "criteria_id": "ORTHO-002-C003",
+          "description": "Failed conservative treatment including NSAIDs and physical therapy",
+          "is_required": true,
+          "evidence_types": ["physical therapy records", "medication records"],
+          "keywords": ["nsaid", "conservative", "physical therapy", "failed"]
+        },
+        {
+          "criteria_id": "ORTHO-002-C004",
+          "description": "Single or two-level disease",
+          "is_required": true,
+          "evidence_types": ["imaging"],
+          "keywords": ["single level", "two level", "one level"]
+        }
+      ],
+      "exclusions": [
+        "Multi-level cervical fusion (requires separate review)",
+        "Posterior approach procedures (covered under different policy)",
+        "Adjacent segment disease revision within 5 years of initial fusion"
+      ],
+      "limitations": [
+        "Maximum two-level fusion without additional justification",
+        "Required specialist: Board-certified neurosurgeon or orthopedic surgeon",
+        "Inpatient hospital stay typically 1-2 days"
+      ],
+      "pre_auth_approval_timeline_days": 7,
+      "appeal_mechanism": "Request neurosurgical peer review",
+      "clinical_guideline_reference": "North American Spine Society Guidelines"
+    },
+    {
+      "policy_id": "ORTHO-003",
+      "policy_name": "Rotator Cuff Repair",
+      "policy_version": "2024.01",
+      "service_category": "surgical_procedure",
+      "cpt_codes": ["23410", "23412", "23415", "23420"],
+      "icd_codes": ["M75.101", "M75.111", "M75.121", "M75.20", "M75.30", "M75.40", "M75.50"],
+      "is_covered": true,
+      "requires_prior_auth": true,
+      "coverage_percentage": 80,
+      "requires_auth_reason": "Orthopedic procedure requiring medical necessity review",
+      "medical_necessity_criteria": [
+        {
+          "criteria_id": "ORTHO-003-C001",
+          "description": "Imaging confirmation of rotator cuff tear",
+          "is_required": true,
+          "evidence_types": ["MRI shoulder", "ultrasound"],
+          "keywords": ["mri", "ultrasound", "rotator cuff", "tear", "rotator cuff tear"]
+        },
+        {
+          "criteria_id": "ORTHO-003-C002",
+          "description": "Symptoms duration of at least 4-6 weeks",
+          "is_required": true,
+          "evidence_types": ["clinical documentation"],
+          "keywords": ["4 weeks", "6 weeks", "symptomatic", "duration"]
+        },
+        {
+          "criteria_id": "ORTHO-003-C003",
+          "description": "Failed non-operative treatment (NSAIDs, physical therapy, injections)",
+          "is_required": true,
+          "evidence_types": ["treatment records", "PT documentation"],
+          "keywords": ["physical therapy", "nsaid", "injection", "conservative", "failed"]
+        },
+        {
+          "criteria_id": "ORTHO-003-C004",
+          "description": "Full-thickness rotator cuff tear",
+          "is_required": false,
+          "evidence_types": ["imaging"],
+          "keywords": ["full thickness", "partial thickness"]
+        }
+      ],
+      "exclusions": [
+        "Partial thickness tears without functional impairment",
+        "Biceps tenodesis without rotator cuff tear"
+      ],
+      "limitations": [
+        "Maximum 2 subacromial injections before surgery authorization",
+        "Physical therapy required both pre- and post-operatively"
+      ],
+      "pre_auth_approval_timeline_days": 5,
+      "appeal_mechanism": "Orthopedic surgical peer review",
+      "clinical_guideline_reference": "AAOS Rotator Cuff Repair Guidelines"
+    }
+  ]
+}

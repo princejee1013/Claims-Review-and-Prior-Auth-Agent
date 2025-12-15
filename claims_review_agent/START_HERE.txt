@@ -1,0 +1,64 @@
+# 🎯 START HERE - 3 Simple Steps
+
+## Step 1️⃣: Open File Explorer
+Navigate to:
+```
+d:\Lanchain-Project\Claims Review and Prior Auth Agent\claims_review_agent\
+```
+
+## Step 2️⃣: Start API
+Double-click: `run_api.bat`
+
+Wait for message:
+```
+INFO:     Uvicorn running on http://0.0.0.0:8000
+```
+
+## Step 3️⃣: Start UI (New Window)
+Double-click: `run_ui.bat`
+
+Wait for message:
+```
+You can now view your Streamlit app in your browser.
+Local URL: http://localhost:8501
+```
+
+## Done! 🎉
+
+- **Web UI**: Open `http://localhost:8501` in browser
+- **API Docs**: Open `http://localhost:8000/docs` in browser
+- **Submit Request**: Click "New Request" in sidebar
+- **View Results**: See decision immediately
+
+---
+
+## Command Line Alternative
+
+If batch files don't work, use command line:
+
+**Terminal 1:**
+```bash
+cd "d:\Lanchain-Project\Claims Review and Prior Auth Agent\claims_review_agent"
+conda activate claims_review_agent
+python run_api.py
+```
+
+**Terminal 2:**
+```bash
+cd "d:\Lanchain-Project\Claims Review and Prior Auth Agent\claims_review_agent"
+conda activate claims_review_agent
+streamlit run ui/app.py
+```
+
+---
+
+## ❓ Issues?
+
+- **Batch file closes**: Check [QUICKSTART.md](QUICKSTART.md) Troubleshooting
+- **Port errors**: Another app using the port - close it first
+- **Module not found**: Make sure conda is activated
+- **Connection refused**: Wait for API to start before opening UI
+
+---
+
+**Everything is ready. Just double-click and go!** 🚀

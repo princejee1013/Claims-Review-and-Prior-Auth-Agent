@@ -1,0 +1,34 @@
+graph TD
+    START([START])
+    DE["1. DOCUMENT EXTRACTOR<br/>(Extract Clinical Data)"]
+    PC["2. POLICY CHECKER<br/>(Find Matching Policies)"]
+    CE["3. CLINICAL EVALUATOR<br/>(Medical Necessity)"]
+    REC["4. RECOMMENDER<br/>(Decision)"]
+    OF["5. OUTPUT FORMATTER<br/>(Format Response)"]
+    EH["ERROR HANDLER<br/>(Log Error & Fail)"]
+    END_OK([END SUCCESS])
+    END_FAIL([END FAILED])
+    
+    START --> DE
+    
+    DE -->|Success| PC
+    DE -->|Failed| EH
+    
+    PC -->|Success| CE
+    PC -->|Failed| EH
+    
+    CE -->|Success| REC
+    CE -->|Failed| EH
+    
+    REC -->|Success| OF
+    REC -->|Failed| EH
+    
+    OF --> END_OK
+    EH --> END_FAIL
+    
+    style DE fill:#e1f5ff
+    style PC fill:#f3e5f5
+    style CE fill:#e8f5e9
+    style REC fill:#fff3e0
+    style OF fill:#fce4ec
+    style EH fill:#ffebee

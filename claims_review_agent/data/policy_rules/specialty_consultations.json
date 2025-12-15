@@ -1,0 +1,89 @@
+{
+  "policies": [
+    {
+      "policy_id": "SPECIALTY-001",
+      "policy_name": "Orthopedic Specialist Consultation",
+      "policy_version": "2024.01",
+      "service_category": "specialist_consultation",
+      "cpt_codes": ["99203", "99204", "99205"],
+      "icd_codes": ["M17", "M19", "M47", "M50", "M75"],
+      "is_covered": true,
+      "requires_prior_auth": false,
+      "coverage_percentage": 80,
+      "requires_auth_reason": "Specialist consultation typically covered without prior auth",
+      "medical_necessity_criteria": [
+        {
+          "criteria_id": "SPECIALTY-001-C001",
+          "description": "Referral from primary care or treating physician",
+          "is_required": true,
+          "evidence_types": ["referral letter"],
+          "keywords": ["referred by", "ordered by", "requested by"]
+        },
+        {
+          "criteria_id": "SPECIALTY-001-C002",
+          "description": "Condition within scope of specialty",
+          "is_required": true,
+          "evidence_types": ["diagnosis codes"],
+          "keywords": []
+        }
+      ],
+      "exclusions": [
+        "Self-referred consultation without PCP referral",
+        "Repeat consultations within 12 months for same condition"
+      ],
+      "limitations": [
+        "Requires valid referral from primary care",
+        "Out-of-network specialist requires pre-authorization"
+      ],
+      "pre_auth_approval_timeline_days": 1,
+      "appeal_mechanism": "Administrative review",
+      "clinical_guideline_reference": "Plan coverage policies"
+    },
+    {
+      "policy_id": "SPECIALTY-002",
+      "policy_name": "Pain Management Consultation",
+      "policy_version": "2024.01",
+      "service_category": "specialist_consultation",
+      "cpt_codes": ["99203", "99204", "99205"],
+      "icd_codes": ["R52.9", "M25.5", "M79.7"],
+      "is_covered": true,
+      "requires_prior_auth": true,
+      "coverage_percentage": 80,
+      "requires_auth_reason": "Ensure medical necessity before specialist pain management visits",
+      "medical_necessity_criteria": [
+        {
+          "criteria_id": "SPECIALTY-002-C001",
+          "description": "Chronic pain condition inadequately managed by primary care",
+          "is_required": true,
+          "evidence_types": ["clinical notes", "medication records"],
+          "keywords": ["chronic pain", "inadequate control", "failed management", "resistant"]
+        },
+        {
+          "criteria_id": "SPECIALTY-002-C002",
+          "description": "Previous treatment trials documented",
+          "is_required": true,
+          "evidence_types": ["medication history", "treatment records"],
+          "keywords": ["medication trial", "previous treatment", "nsaid", "physical therapy"]
+        },
+        {
+          "criteria_id": "SPECIALTY-002-C003",
+          "description": "Not solely for medication refills",
+          "is_required": true,
+          "evidence_types": ["visit notes"],
+          "keywords": ["evaluation", "management", "intervention"]
+        }
+      ],
+      "exclusions": [
+        "Initial consultation from patient without PCP coordination",
+        "Medication refill visits"
+      ],
+      "limitations": [
+        "Maximum 12 visits per year without additional authorization",
+        "Requires PCP involvement in pain management plan"
+      ],
+      "pre_auth_approval_timeline_days": 3,
+      "appeal_mechanism": "Pain management peer review",
+      "clinical_guideline_reference": "Evidence-based pain management guidelines"
+    }
+  ]
+}
